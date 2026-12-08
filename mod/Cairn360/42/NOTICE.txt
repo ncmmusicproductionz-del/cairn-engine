@@ -1,0 +1,13 @@
+Cairn360 - a 3D engine for Project Zomboid
+Created by AtomicHD (aka ZED) - https://www.youtube.com/atomichd
+
+Any version built from this source must credit:
+    Based on Cairn360 by AtomicHD - https://www.youtube.com/atomichd
+See LICENSE.txt for the full terms.
+
+Requires ZombieBuddy (separate mod, not included).
+Project Zomboid (c) The Indie Stone. Not affiliated with or endorsed by The Indie Stone.
+
+Built-in 3D models (media/cairn/voxel): made with PZ Voxel Studio in the Project Viewpoint
+model package format, shared for public use; textures from Project Zomboid's sprite art.
+Packed for Cairn360 by AtomicHD. Full credits: 42/media/cairn/voxel/CREDITS.txt.

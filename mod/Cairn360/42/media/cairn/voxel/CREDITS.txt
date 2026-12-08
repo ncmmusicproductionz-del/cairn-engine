@@ -1,0 +1,18 @@
+Cairn360 built-in 3D models - credits
+=====================================
+
+Models
+  8,629 3D models for Project Zomboid game sprites, made with PZ Voxel Studio
+  (the "PZ Voxel Studio models" packages, including "Voxel Studio for Viewpoint:
+  switches and railings"), made in the Project Viewpoint model package format.
+  Shared for public use.
+
+Game art
+  The models' textures are made from Project Zomboid's own sprite art.
+  Project Zomboid (c) The Indie Stone. Not affiliated with or endorsed by The Indie Stone.
+
+Packing and the 3D engine
+  Packed for Cairn360 and made to load in it by AtomicHD (aka ZED)
+  https://www.youtube.com/atomichd
+  Textures resized to at most 256 px and 256 colours, duplicates removed
+  (src/tools/pack-models.py --single). The original models are unchanged in shape.

@@ -1,0 +1,18 @@
+{
+  "cairnPack": 1,
+  "id": "demo-seasonal",
+  "requires": ["demo-furniture"],
+  "priority": 20,
+  "materials": {
+    "plaid": { "albedo": "textures/xmas_plaid.png", "roughness": 0.7 }
+  },
+  "swapLayers": {
+    "christmas": {
+      "priority": 500,
+      "enabled": false,
+      "rules": [
+        { "select": { "tag": "seating" }, "slot": "*", "material": "plaid" }
+      ]
+    }
+  }
+}

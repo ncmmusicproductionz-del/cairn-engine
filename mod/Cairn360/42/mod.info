@@ -1,0 +1,12 @@
+name=Cairn360
+id=Cairn360
+author=AtomicHD
+url=https://www.youtube.com/atomichd
+modversion=1.46.1
+poster=poster.png
+icon=icon.png
+description=Cairn360 by AtomicHD (www.youtube.com/atomichd). Real isometric 3D for Project Zomboid, in the game's own look: every texture comes from the game, so mods that change the world show up too. F7 = Isometric 3D on/off, hold F7 = the Cairn menu. Hold the middle mouse button and drag to turn the view to any angle, Backspace resets it. 17 Looks and ARF shader packs in the Look tab, Hills in World > Experiments, Ctrl+F9 = ticket desk. Requires ZombieBuddy. Do not use together with ATOMICSTEXTURES3D. Source included under the Cairn360 License.
+require=\ZombieBuddy
+javaJarFile=media/java/cairn.jar
+javaPkgName=cairn
+ZBVersionMin=2.3.0

@@ -1,0 +1,13 @@
+# Cairn360 example texture pack - by AtomicHD (www.youtube.com/atomichd)
+name = Winter Knox
+author = AtomicHD
+description = Deep snow on the grass, frosted bushes and trees, cold pale skies.
+
+# snow over grass and dirt, one picture every 3 x 3 tiles
+floor blends_natural_01 = snow.png 3
+# frost on the game's trees, bushes and grass tufts, cold roads
+tint e_ = 0.84 0.9 1.0
+tint f_bushes = 0.86 0.92 1.0
+tint vegetation_ = 0.86 0.92 1.0
+tint blends_grassoverlays = 0.9 0.94 1.0
+tint blends_street = 0.9 0.93 1.0

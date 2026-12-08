@@ -18,9 +18,34 @@ The engine does not build on its own yet. Known gaps:
 
 Contributions that close these gaps are welcome.
 
+## Cairn360: Project Zomboid in 3D
+
+Cairn360 is the first game built on Cairn. It plays Project Zomboid (Build 42) in 3D using the
+game files from **your own** copy. You must own Project Zomboid on Steam. No game files are in
+this repository.
+
+Setup with the Cairn launcher (`launcher/`):
+
+1. Install Project Zomboid from Steam.
+2. Start the Cairn launcher. It looks for Project Zomboid. If it can't find it, click **Browse**
+   and pick the folder with `projectzomboid.jar` in it.
+3. Click **Play**. Cairn builds against your `projectzomboid.jar` and reads the maps, tiles,
+   textures and sounds from your install.
+
+The Zomboid-specific code is in `src/zomboid/java` (it compiles only against your `projectzomboid.jar`),
+and the Cairn360 Lua mod is in `mod/Cairn360`. The mod folder has its own license
+(`mod/Cairn360/42/LICENSE.txt`, credit required). Cairn360 also needs the ZombieBuddy mod, which is
+not included.
+
+Project Zomboid (c) The Indie Stone. Cairn is not affiliated with or endorsed by The Indie Stone.
+
 ## Layout
 
 ```
+launcher/            Cairn launcher: finds your game, picks mods and memory, starts Cairn
+src/zomboid/java     Project Zomboid side (needs your projectzomboid.jar)
+mod/                 Cairn360 Lua mod and example content packs
+tools/               game-loop template (gen_area.py makes TestArea.java), FindGame.ps1
 src/main/java        engine (cairn.*, atomics.dh)
 src/main/resources   ARF shader packs and engine shaders
 src/gltest/java      GL test rig

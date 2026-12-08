@@ -1,0 +1,4 @@
+# Cairn360 example texture pack - by AtomicHD (www.youtube.com/atomichd)
+name = Retro Pixel
+author = AtomicHD
+description = Chunky 16-colour pixel art for every Cairn material, rug and sky, like a 90s PC game.

@@ -1,0 +1,11 @@
+# Cairn360 example texture pack - by AtomicHD (www.youtube.com/atomichd)
+name = Neon Nights
+author = AtomicHD
+description = Synthwave Knox: magenta and violet skies with a striped retro sun, purple streets, neon road lines and glowing screens.
+
+tint blends_street = 0.72 0.62 0.98
+tint e_ = 0.78 0.66 1.0
+tint f_bushes = 0.8 0.68 1.0
+tint vegetation_ = 0.8 0.68 1.0
+tint blends_natural_01 = 0.62 0.8 0.92
+tint blends_grassoverlays = 0.62 0.8 0.92

@@ -1,0 +1,6 @@
+# vehicle id = across up along (metres): seat corrections from the Blender seat studio
+ModernCar = 0.0000 -0.1423 0.0000 0.00
+OffRoad = 0.0000 0.1984 0.0000 0.00
+SportsCar = 0.0000 -0.0913 0.1942 -24.57
+StepVan = 0.0000 0.3193 0.0982 -3.27
+Van = 0.0000 0.2936 0.5172 0.00

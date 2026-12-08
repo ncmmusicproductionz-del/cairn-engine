@@ -1,0 +1,135 @@
+# Cairn360 by AtomicHD - https://www.youtube.com/atomichd
+# Exact 3D models for game sprites. Checked by eye against the sprite art.
+#
+#   sprite_name, other_name = KIND [height]       a Cairn 3D model (FRIDGE, CHAIR, PICNIC_TABLE ...)
+#   prefix*                 = KIND                every sprite starting with prefix
+#   name = CARD material [height]                 foliage cards with a Cairn material (bush_fern, grass_tall ...)
+#   name = DECAL | BILLBOARD | NONE               flat on the floor / the game picture upright / nothing special
+#
+# An exact name beats a prefix. Texture packs and other mods can ship their own copy of this file
+# (media/cairn/models/sprite_models.txt); an enabled pack's copy wins.
+
+# ---------------------------------------------------------------- kitchen and laundry
+appliances_cooking_01_5, appliances_cooking_01_15 = STOVE
+appliances_cooking_01_28, appliances_cooking_01_77 = MICROWAVE
+appliances_cooking_01_32, appliances_cooking_01_33 = TOASTER
+appliances_cooking_01_56 = COFFEE_MAKER
+appliances_cooking_01_69, appliances_cooking_01_70 = HOOD
+appliances_laundry_01_1, appliances_laundry_01_4 = WASHER
+appliances_laundry_01_7, appliances_laundry_01_12, appliances_laundry_01_13 = DRYER
+appliances_laundry_01_28, appliances_laundry_01_29, appliances_laundry_01_30, appliances_laundry_01_31 = CLOTHESLINE
+appliances_refrigeration_01_8, appliances_refrigeration_01_29 = FRIDGE
+fixtures_counters_01_9, fixtures_counters_01_10, fixtures_counters_01_11, fixtures_counters_01_12, fixtures_counters_01_13 = COUNTER
+fixtures_counters_01_51, fixtures_counters_01_52, fixtures_counters_01_53, fixtures_counters_01_102 = COUNTER
+fixtures_sinks_01_4, fixtures_sinks_01_8 = SINK_COUNTER
+fixtures_sinks_01_13, fixtures_sinks_01_14 = SINK
+
+# ---------------------------------------------------------------- electronics
+appliances_television_01_4, appliances_television_01_5, appliances_television_01_6 = TV
+appliances_com_01_72 = COMPUTER
+appliances_com_01_80, appliances_com_01_81 = ANTENNA
+location_business_office_generic_02_13 = PHONE
+appliances_01_8, appliances_01_29, appliances_01_51, appliances_01_60 = BILLBOARD
+
+# ---------------------------------------------------------------- bathroom
+fixtures_bathroom_01_0, fixtures_bathroom_01_1 = TOILET
+fixtures_bathroom_01_28, fixtures_bathroom_01_29 = WALL_CABINET
+fixtures_bathroom_01_54, fixtures_bathroom_01_55 = SINK
+
+# ---------------------------------------------------------------- furniture
+furniture_bedding_01_* = BED
+furniture_seating_indoor_01_51 = OFFICE_CHAIR
+furniture_seating_indoor_02_0, furniture_seating_indoor_02_1, furniture_seating_indoor_02_2 = CHAIR
+furniture_seating_indoor_03_45, furniture_seating_indoor_03_47 = CHAIR
+furniture_seating_indoor_02_48, furniture_seating_indoor_02_49 = ARMCHAIR
+furniture_seating_indoor_03_26, furniture_seating_indoor_03_37 = ARMCHAIR
+furniture_seating_indoor_03_36 = SOFA
+furniture_shelving_01_0, furniture_shelving_01_2 = WALL_SHELF
+furniture_shelving_01_23, furniture_shelving_01_55 = SHELF
+furniture_shelving_01_40, furniture_shelving_01_41 = BOOKCASE
+furniture_storage_01_13, storage_01_21 = DRESSER
+furniture_storage_01_36, furniture_storage_01_37, furniture_storage_01_38, furniture_storage_01_39 = WARDROBE
+furniture_storage_02_1, furniture_storage_02_13 = LOCKER
+furniture_storage_01_54 = TABLE
+furniture_tables_high_01_23 = ROUND_TABLE
+furniture_tables_high_01_40, furniture_tables_high_01_41 = TABLE
+furniture_tables_low_01_12, furniture_tables_low_01_13 = TABLE
+location_business_office_generic_01_42, location_business_office_generic_01_43 = DESK
+crafted_02_92 = STOOL
+books_misc_01_*, books_misc_02_* = BOOKS
+
+# ---------------------------------------------------------------- lights
+lighting_indoor_02_3 = LAMP 0.55
+lighting_indoor_02_72, lighting_indoor_02_73, lighting_indoor_02_74, lighting_indoor_02_75 = CEILING_LIGHT
+lighting_indoor_02_44, lighting_indoor_02_45, lighting_indoor_02_80 = TUBE_LIGHT
+lighting_indoor_03_16, lighting_indoor_03_17 = TUBE_LIGHT
+lighting_outdoor_01_34, lighting_outdoor_01_38, lighting_outdoor_01_40 = WALL_LAMP
+
+# ---------------------------------------------------------------- storage, crates, junk
+carpentry_01_16, carpentry_02_54, carpentry_02_116 = CRATE
+constructedobjects_01_47, furniture_storage_02_17, furniture_storage_02_29 = CRATE
+carpentry_02_122, industry_01_22 = BARREL
+carpentry_02_12, carpentry_02_13, carpentry_02_14 = SANDBAGS
+carpentry_03_17, carpentry_03_18, carpentry_03_19, carpentry_03_33, carpentry_03_35 = LUMBER
+fencing_damaged_01_* = LUMBER
+carpentry_02_100, carpentry_02_101 = BILLBOARD
+trashcontainers_01_16, trashcontainers_01_20 = TRASH_BIN
+storage_01_46 = PLANT_POT
+location_business_machinery_01_48 = TYRE
+
+# ---------------------------------------------------------------- industry
+industry_01_4 = WALL_AC
+industry_02_238, industry_02_247 = PIPE
+industry_02_189, industry_02_193, industry_02_196, industry_02_197, industry_02_198, industry_02_206, industry_02_217 = CABLES
+industry_02_177, industry_02_180, industry_02_213 = BILLBOARD
+
+# ---------------------------------------------------------------- yards, camping and farms
+camping_01_8, camping_01_9, camping_01_10, camping_01_11 = PICNIC_TABLE
+camping_01_28, camping_01_29 = LOG_STACK
+location_farm_accesories_01_14, location_farm_accesories_01_15 = TROUGH
+location_farm_accesories_01_58, location_farm_accesories_01_66 = OUTHOUSE
+location_farm_accesories_01_62, location_farm_accesories_01_63 = BILLBOARD
+vegetation_farm_01_16 = HAY_BALE
+vegetation_farm_01_12, vegetation_farm_01_13 = DECAL
+vegetation_indoor_01_* = PLANT_POT
+vegetation_ornamental_01_48 = GNOME
+
+# ---------------------------------------------------------------- nature: rocks, twigs, ferns, ground plants
+boulders* = ROCK
+d_generic_1_22, d_generic_1_23, d_generic_1_24, d_generic_1_25 = ROCK 0.25
+d_generic_1_9, d_generic_1_10 = STUMP
+d_generic_1_11, d_generic_1_12, d_generic_1_13, d_generic_1_14, d_generic_1_15 = BRANCHES
+d_generic_1_28, d_generic_1_30, d_generic_1_31 = BRANCHES
+d_generic_1_0, d_generic_1_1, d_generic_1_2, d_generic_1_5, d_generic_1_6, d_generic_1_7, d_generic_1_8 = CARD grass_dry 0.35
+d_generic_1_16, d_generic_1_17, d_generic_1_18, d_generic_1_21, d_generic_1_26 = CARD grass_dry 0.5
+d_generic_1_48, d_generic_1_49, d_generic_1_50, d_generic_1_51, d_generic_1_52, d_generic_1_53, d_generic_1_54, d_generic_1_55 = CARD bush_fern 0.5
+d_generic_1_80, d_generic_1_81, d_generic_1_82, d_generic_1_83, d_generic_1_84, d_generic_1_85, d_generic_1_86, d_generic_1_87 = CARD bush_fern 0.65
+d_plants_1_* = CARD shrub_green 0.45
+d_plants_1_18, d_plants_1_19 = CARD grass_tall_green 0.8
+d_plants_1_27, d_plants_1_42 = CARD wildflowers 0.35
+d_plants_1_36 = CARD bush_fern 0.7
+d_plants_1_60 = CARD shrub_flowering_pink 0.4
+d_plants_1_37, d_plants_1_53, d_plants_1_54 = CARD bush_green 0.5
+
+# ---------------------------------------------------------------- second export: shops, street, rail
+location_shop_generic_01_12, location_shop_generic_01_13, location_shop_generic_01_14, location_shop_generic_01_15 = SHOP_SHELF
+location_shop_generic_01_64, location_shop_generic_01_65, location_shop_generic_01_66 = SHOP_SHELF
+location_shop_generic_01_72, location_shop_generic_01_73 = SHOP_SHELF
+food_01_64, food_01_65 = GOODS
+food_01_20, food_01_21, food_01_32, food_01_58, food_02_19, food_02_36, food_02_56, food_02_57 = GOODS 0.3
+location_shop_greenes_01_24 = CRATE
+furniture_shelving_01_24, furniture_shelving_01_25 = METAL_SHELF
+industry_railroad_01_0, industry_railroad_01_2 = RAILS 1
+industry_railroad_01_1 = RAILS 0.2
+street_decoration_01_29 = BARRIER
+street_decoration_01_39 = PAYPHONE
+lighting_outdoor_01_9 = STREET_LIGHT
+lighting_outdoor_01_16 = PIPE
+lighting_outdoor_01_42, books_misc_02_28, books_misc_02_29 = BILLBOARD
+
+# ---------------------------------------------------------------- the game's own power line pieces
+# pole on the ground level, crossarm top and wires on the level above (WIRES 2 = two wires, 1 = one)
+appliances_com_01_88, appliances_com_01_89 = UTILITY_POLE
+appliances_com_01_93 = POLE_TOP
+appliances_com_01_96 = WIRES 2
+appliances_com_01_97 = WIRES 1

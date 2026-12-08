@@ -1,0 +1,4 @@
+# Cairn360 example texture pack - by AtomicHD (www.youtube.com/atomichd)
+name = Toon Town
+author = AtomicHD
+description = Cartoon look: flat bold colours with ink outlines on every Cairn material, cel-shaded foliage and painted flat skies.

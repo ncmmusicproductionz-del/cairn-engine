@@ -1,0 +1,11 @@
+# Cairn360 example texture pack - by AtomicHD (www.youtube.com/atomichd)
+name = Autumn Knox
+author = AtomicHD
+description = Orange, red and gold leaves everywhere, leaf litter on the lawns, warm low sun in the skies.
+
+floor blends_natural_01 = leaflitter.png 2
+tint e_ = 1.0 0.7 0.42
+tint e_newgrass = 0.95 0.8 0.5
+tint f_bushes = 1.0 0.72 0.45
+tint vegetation_ = 1.0 0.74 0.48
+tint blends_grassoverlays = 0.95 0.8 0.52

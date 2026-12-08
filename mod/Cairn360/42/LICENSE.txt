@@ -1,0 +1,35 @@
+Cairn360 License (attribution required)
+
+Copyright (c) 2026 AtomicHD (aka ZED) - https://www.youtube.com/atomichd
+All rights reserved except as granted below.
+
+Cairn360 ("the Software") is the 3D engine, Lua scripts, shaders, art, materials and
+documentation in this package. Permission is granted, free of charge, to anyone who
+obtains a copy of the Software to use, study, copy, modify, merge, publish and
+redistribute it, and to publish modified versions ("Derived Versions"), under these
+conditions:
+
+1. Credit. Every copy and every Derived Version, and every page it is published on
+   (Steam Workshop page, mod description, download page, video description), must
+   visibly credit the original author in this form or an equivalent one:
+
+       Based on Cairn360 by AtomicHD - https://www.youtube.com/atomichd
+
+2. Notices stay. This LICENSE.txt and NOTICE.txt must be included, unchanged, in every
+   copy and every Derived Version, and the author line at the top of each source file
+   must be kept.
+
+3. Mark changes. A Derived Version must say that it is modified, and must not be
+   presented as the original Cairn360 or as made or endorsed by AtomicHD.
+
+4. No sale. The Software and Derived Versions may not be sold or put behind a paywall.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR ITS USE.
+
+Project Zomboid is a game by The Indie Stone; its code, art and models are not part of the
+Software and are not covered by this licence. ZombieBuddy is a separate mod by its own
+authors, required to run Cairn360 and not included.

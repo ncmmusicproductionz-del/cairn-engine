@@ -1,0 +1,45 @@
+{
+  "cairnPack": 1,
+  "id": "demo-furniture",
+  "name": "Demo Furniture",
+  "version": "1.0.0",
+  "priority": 10,
+
+  "textures": {
+    "sofa_red":  "textures/sofa_red.png",
+    "sofa_blue": { "file": "textures/sofa_blue.png", "colorSpace": "srgb", "mipmaps": true }
+  },
+
+  "materials": {
+    "fabric_red": { "albedo": "sofa_red", "roughness": 0.9, "metallic": 0.0 },
+    "oak":        { "baseColor": [0.55, 0.38, 0.22, 1.0], "orm": "textures/oak_orm.png" }
+  },
+
+  "models": {
+    "sofa": {
+      "lods": [
+        { "mesh": "models/sofa.glb",       "maxDistance": 25 },
+        { "mesh": "models/sofa_lod1.gltf", "maxDistance": 80 }
+      ],
+      "materials": { "Fabric": "fabric_red" },
+      "tags": ["seating", "indoor"],
+      "bind": { "sprites": ["furniture_seating_indoor_01_*", { "sprite": "furniture_seating_indoor_01_7", "yaw": 90 }], "priority": 0 }
+    },
+    "crate": {
+      "mesh": "models/sofa.glb",
+      "materials": { "*": "oak" },
+      "tags": ["storage"],
+      "bind": { "sprites": ["furniture_*"], "priority": -10 }
+    }
+  },
+
+  "swapLayers": {
+    "variants": {
+      "priority": 100,
+      "rules": [
+        { "select": { "sprite": "furniture_seating_indoor_01_4" }, "slot": "Fabric",
+          "textures": { "albedo": "sofa_blue" } }
+      ]
+    }
+  }
+}
