@@ -109,6 +109,6 @@ In short: you may use, change and share Cairn, and make your own games with it, 
    `Based on Cairn360 by AtomicHD - https://www.youtube.com/atomichd`
 2. Keep LICENSE, NOTICE and the author line at the top of each source file.
 3. Say that your version is modified, and don't present it as made or endorsed by AtomicHD.
-4. Don't sell it or put it behind a paywall.
+4. You may sell your game or your modified version, as long as you follow 1 to 3.
 
 Project Zomboid is a game by The Indie Stone and is not covered by this license.
