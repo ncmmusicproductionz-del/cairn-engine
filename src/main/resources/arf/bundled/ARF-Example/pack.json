@@ -1,0 +1,30 @@
+{
+  "name": "ARF Example - Overcast Knox",
+  "version": "1.3",
+  "author": "AtomicHD",
+  "description": "A small example of every ARF pack feature: options and profiles, #include, an aux buffer, a custom texture, depth fog with reconstructed normals, a world.glsl hook, and the API 2 engine effects: reflections (arf_SSR), volumetric light (arf_Volumetric) and PZ3D's sun shadows (<arf/shadows.glsl>). Defaults are AtomicHD's settings: AgX tonemapper, puddle tint on, no grain or AO. Copy it to start your own pack - ARF-Example itself is refreshed when the mod updates.",
+  "arfApi": 3,
+  "buffers": {
+    "aux0": {
+      "format": "R16F",
+      "scale": 0.5,
+      "clear": true
+    }
+  },
+  "textures": {
+    "grainTex": {
+      "file": "textures/grain.png",
+      "filter": "linear",
+      "wrap": "repeat"
+    }
+  },
+  "ssr": {
+    "wet": 1.0,
+    "dry": "FLOOR_GLOSS"
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "beams": "BEAM_STRENGTH"
+  }
+}

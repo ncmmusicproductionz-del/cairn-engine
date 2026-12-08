@@ -1,0 +1,6 @@
+{
+  "SUBTLE": {"BLUR": 8.0, "BAND_SIZE": 0.3, "SATURATION": 1.25},
+  "DIORAMA": {},
+  "TINY TOWN": {"BLUR": 26.0, "BAND_SIZE": 0.14, "FALLOFF": 0.22, "SATURATION": 1.7, "GLOSS": 1.6},
+  "STOP-MOTION": {"STOP_MOTION": true, "BLUR": 18.0, "SATURATION": 1.6}
+}

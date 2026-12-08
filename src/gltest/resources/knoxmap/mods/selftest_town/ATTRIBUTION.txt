@@ -1,0 +1,26 @@
+Selftest: Town
+==============
+
+A Project Zomboid map generated with KnoxMap (https://github.com/spytheeuclidean-a11y/knoxmap).
+
+MAP DATA
+Map data (c) OpenStreetMap contributors, available under the Open Database
+License (ODbL): https://www.openstreetmap.org/copyright
+
+This map is a Produced Work made from OpenStreetMap data. It was derived from
+the OpenStreetMap data inside this area (south, west, north, east):
+    [None, None, None, None]
+downloaded on or before 2026-10-27, using the open-source
+method in KnoxMap at the address above. If you publish this map, keep this
+file with it and credit "Map data (c) OpenStreetMap contributors".
+
+Buildings' interiors, residents and zombies are invented by the generator and
+do not describe the real places or anyone connected with them. Not for
+navigation or any real-world use.
+
+PROJECT ZOMBOID
+Thanks to The Indie Stone for creating Project Zomboid (https://projectzomboid.com/),
+which made this possible. This is an unofficial fan production for
+non-commercial purposes made under the Indie Stone Terms
+(https://projectzomboid.com/blog/support/terms-conditions/).
+KnoxMap is not made, endorsed or supported by The Indie Stone.

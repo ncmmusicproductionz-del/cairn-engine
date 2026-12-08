@@ -1,0 +1,4 @@
+name=Big City
+id=big_city
+description=Big City, generated from real-world map data with KnoxMap by euclid80tr. Map data (c) OpenStreetMap contributors (ODbL). Optional: Spawn Selector (choose where to start).
+require=Erikas_Tiles

@@ -1,0 +1,5 @@
+{
+  "GEN 1": {"GRAIN": 2.2, "GAIN": 6.0, "HALO": 1.8},
+  "GEN 3": {},
+  "WHITE PHOSPHOR": {"PHOSPHOR": "WHITE", "GRAIN": 0.7, "GAIN": 11.0}
+}

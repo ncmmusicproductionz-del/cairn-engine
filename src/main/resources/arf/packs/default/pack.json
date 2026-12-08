@@ -1,0 +1,17 @@
+{
+  "name": "ARF Default",
+  "version": "1.2",
+  "author": "AtomicHD",
+  "description": "ARF's built-in look: bloom from bright highlights, a tonemap that keeps PZ3D's colours, light grading and FXAA, plus reflections on wet streets and volumetric light (sun shafts, haze, lamp glow). Used when no shader pack is selected; any stage a pack leaves out comes from here.",
+  "arfApi": 3,
+  "defaultProfile": "MEDIUM",
+  "ssr": {
+    "wet": 1.0,
+    "dry": "FLOOR_GLOSS"
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "beams": "BEAM_STRENGTH"
+  }
+}

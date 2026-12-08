@@ -1,0 +1,16 @@
+{
+  "name": "ARF Dread",
+  "version": "1.2",
+  "author": "AtomicHD",
+  "description": "Survival horror: drained colours, a sickly tint, fog that closes in at night, darker nights, film grain, and the screen reacting to panic and injuries. Thick air catches every lamp and torch beam; wet streets shine. Your flashlight beam hangs in the fog, and your body is on the screen: heavy eyelids, sickness, frost and pain.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.35,
+    "beams": "BEAM_STRENGTH"
+  }
+}

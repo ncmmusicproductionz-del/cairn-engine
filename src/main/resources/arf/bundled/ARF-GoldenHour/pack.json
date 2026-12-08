@@ -1,0 +1,24 @@
+{
+  "name": "ARF Golden Hour",
+  "version": "1.2",
+  "author": "AtomicHD",
+  "description": "A warm Kentucky summer: volumetric sun shafts through PZ3D's shadows and screen-space god rays streaming past buildings and trees, soft bloom, sun haze in the distance, rich colour and a light sharpen.",
+  "arfApi": 3,
+  "buffers": {
+    "aux0": {
+      "format": "RGBA16F",
+      "scale": 0.5,
+      "clear": true
+    }
+  },
+  "ssr": {
+    "wet": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.7,
+    "sun": 1.1,
+    "beams": "BEAM_STRENGTH"
+  }
+}

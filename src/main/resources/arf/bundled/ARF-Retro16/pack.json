@@ -1,0 +1,7 @@
+{
+  "name": "ARF Retro 16-bit",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Project Zomboid as a 16-bit console game: chunky pixels, a limited palette with ordered dithering, one-pixel sprite outlines and optional scanlines. Palettes for 16-bit, 8-bit and a four-green handheld. Light on the graphics card.",
+  "arfApi": 3
+}

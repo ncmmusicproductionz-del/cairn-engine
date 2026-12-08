@@ -1,0 +1,5 @@
+{
+  "LOW": {"AO": false, "FOG": true, "GRAIN": 0.0, "SSR": false, "VOLUMETRIC": false},
+  "MEDIUM": {"AO": true, "AO_SAMPLES": 8},
+  "HIGH": {"AO": true, "AO_SAMPLES": 16, "SSR_STRENGTH": 1.2}
+}

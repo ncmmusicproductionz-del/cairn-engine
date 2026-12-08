@@ -1,0 +1,19 @@
+{
+  "name": "ARF Realism",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Knox County as a camera sees it: real reflections on wet streets and puddles, light in the air through windows and trees, distance that turns blue and soft, filmic AgX colour that never clips, a clean sharpen. Made for the iso view and every turn of it as much as third person.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 1.2,
+    "dry": "FLOOR_GLOSS",
+    "puddles": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.65,
+    "sun": 1.0,
+    "beams": "BEAM_STRENGTH"
+  }
+}

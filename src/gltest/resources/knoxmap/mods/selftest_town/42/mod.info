@@ -1,0 +1,3 @@
+name=Selftest: Town
+id=selftest_town
+description=Selftest: Town, generated from real-world map data with KnoxMap by euclid80tr. Map data (c) OpenStreetMap contributors (ODbL). Optional: Spawn Selector (choose where to start).

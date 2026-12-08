@@ -1,0 +1,17 @@
+{
+  "name": "ARF Bodycam",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Found footage from a body-worn camera: fisheye lens, harsh digital exposure that brightens the dark with noise, compression blocks, edge fringing, sharpening halos, and a blinking REC light with the in-game day and time. Best in first person.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.6,
+    "sun": 1.0,
+    "beams": "BEAM_STRENGTH"
+  }
+}

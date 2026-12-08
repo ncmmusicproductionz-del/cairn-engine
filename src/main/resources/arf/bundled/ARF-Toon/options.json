@@ -1,0 +1,10 @@
+{
+  "options": [
+    { "id": "BANDS", "type": "int", "default": 3, "min": 2, "max": 6, "step": 1, "label": "Light bands (world.glsl)", "tooltip": "Restart the game after changing it." },
+    { "id": "OUTLINES", "type": "bool", "default": true, "label": "Ink outlines" },
+    { "id": "OUTLINE_WIDTH", "type": "float", "default": 1.0, "min": 0.5, "max": 3.0, "step": 0.25, "label": "Outline width" },
+    { "id": "SATURATION", "type": "float", "default": 1.35, "min": 0.8, "max": 2.0, "step": 0.05, "label": "Saturation" },
+    { "id": "POSTERIZE", "type": "bool", "default": false, "label": "Posterize colours" }
+  ],
+  "screen": ["BANDS", "", "OUTLINES", "OUTLINE_WIDTH", "", "SATURATION", "POSTERIZE"]
+}

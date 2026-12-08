@@ -1,0 +1,17 @@
+{
+  "name": "ARF Noir",
+  "version": "1.2",
+  "author": "AtomicHD",
+  "description": "Black and white film noir: hard contrast, deep shadows, grain and a heavy vignette. Optionally keeps blood and red things in colour, and makes rainy streets shine. Street lamps glow in the night air. Headlights and flashlights carve white beams through the dark.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.45,
+    "sun": 0.5,
+    "beams": "BEAM_STRENGTH"
+  }
+}

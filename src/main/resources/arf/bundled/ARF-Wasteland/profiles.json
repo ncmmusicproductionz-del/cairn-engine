@@ -1,0 +1,5 @@
+{
+  "LIGHT DUST": {"DUST": 0.5, "HEAT_HAZE": 0.5},
+  "DUSTY": {},
+  "DUST STORM": {"DUST": 3.0, "VOLUMETRIC_DENSITY": 0.012, "GRAIN": 1.6}
+}

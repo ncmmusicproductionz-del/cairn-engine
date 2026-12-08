@@ -1,0 +1,1 @@
+{ "LOW": {"GODRAYS": false, "SHARPEN": 0.0, "SSR": false, "VOLUMETRIC": false}, "MEDIUM": {}, "HIGH": {"GODRAY_STRENGTH": 0.9, "VOLUMETRIC_STRENGTH": 1.6} }

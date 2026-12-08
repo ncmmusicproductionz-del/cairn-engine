@@ -1,0 +1,1 @@
+{ "CLEAN TAPE": { "NOISE": 0.1, "WOBBLE": 0.1, "TRACKING": false }, "WORN TAPE": { }, "CHEWED TAPE": { "RESOLUTION": "240p", "NOISE": 0.6, "WOBBLE": 0.8, "CHROMA_BLEED": 1.0, "CURVE": true } }

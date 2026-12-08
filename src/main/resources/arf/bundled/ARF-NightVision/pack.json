@@ -1,0 +1,14 @@
+{
+  "name": "ARF Night Vision",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Night-vision goggles: the dark is amplified into glowing green (or white phosphor) with lively grain, lights flare into halos, an infrared illuminator lights what is in front of you, and an optional tube or binocular view. Turns the deadliest nights into something you can see in.",
+  "arfApi": 3,
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.4,
+    "sun": 0.6,
+    "beams": "BEAM_STRENGTH"
+  }
+}

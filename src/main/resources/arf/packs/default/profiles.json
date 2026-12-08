@@ -1,0 +1,5 @@
+{
+  "LOW": {"BLOOM": false, "FXAA": false, "STATUS_EFFECTS": false, "SSR": false, "VOLUMETRIC": false},
+  "MEDIUM": {},
+  "HIGH": {"SSR_STRENGTH": 1.2, "VOLUMETRIC_STRENGTH": 1.2}
+}

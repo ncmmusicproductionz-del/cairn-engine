@@ -1,0 +1,17 @@
+{
+  "name": "ARF Vivid",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Clean, bright and punchy: local contrast that brings out every brick and plank, vibrance that wakes up dull colours without burning the bright ones, filmic ACES, crisp sharpening, reflections when it rains. The game's art at its best, in the iso view and every other.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.6,
+    "sun": 0.9,
+    "beams": "BEAM_STRENGTH"
+  }
+}

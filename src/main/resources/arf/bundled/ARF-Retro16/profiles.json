@@ -1,0 +1,6 @@
+{
+  "16-BIT": {},
+  "8-BIT": {"PALETTE": "8BIT", "PIXEL_HEIGHT": 200},
+  "HANDHELD": {"PALETTE": "GAMEBOY", "PIXEL_HEIGHT": 144, "OUTLINES": false},
+  "HD PIXEL ART": {"PIXEL_HEIGHT": 360, "DITHER": false}
+}

@@ -1,0 +1,14 @@
+{
+  "options": [
+    {"id": "RESOLUTION", "type": "choice", "default": "480p", "values": ["240p", "360p", "480p"], "label": "Tape resolution"},
+    {"id": "CHROMA_BLEED", "type": "float", "default": 0.6, "min": 0.0, "max": 1.0, "step": 0.1, "label": "Colour bleed"},
+    {"id": "SCANLINES", "type": "float", "default": 0.35, "min": 0.0, "max": 1.0, "step": 0.05, "label": "Scanlines"},
+    {"id": "NOISE", "type": "float", "default": 0.25, "min": 0.0, "max": 1.0, "step": 0.05, "label": "Tape noise"},
+    {"id": "WOBBLE", "type": "float", "default": 0.3, "min": 0.0, "max": 1.0, "step": 0.1, "label": "Wobble"},
+    {"id": "TRACKING", "type": "bool", "default": true, "label": "Tracking line"},
+    {"id": "CURVE", "type": "bool", "default": false, "label": "CRT curve"},
+    {"id": "BODY_FX", "type": "bool", "default": true, "label": "Body effects", "tooltip": "Your character's state on screen: heavy eyelids and slow blinks when tired, sway and a sallow tint when sick, frost when freezing, red pulses in pain, a flash when hurt, and your breath in cold air."},
+    {"id": "BODY_STRENGTH", "type": "float", "default": 1.0, "min": 0.0, "max": 2.0, "step": 0.1, "label": "Body effects strength"}
+  ],
+  "screen": ["RESOLUTION", "", "CHROMA_BLEED", "SCANLINES", "NOISE", "WOBBLE", "", "TRACKING", "CURVE", "", "BODY_FX", "BODY_STRENGTH"]
+}

@@ -1,0 +1,1 @@
+{ "LOW": {"DOF": false, "CHROMATIC": 0.0, "SSR": false, "VOLUMETRIC": false}, "MEDIUM": {}, "HIGH": {"DOF_STRENGTH": 0.8} }

@@ -1,0 +1,1 @@
+function SpawnPoints() return {} end

@@ -1,0 +1,24 @@
+{
+  "options": [
+    {"id": "TONEMAP", "type": "choice", "default": "REINHARD", "values": ["NEUTRAL", "ACES", "AGX", "REINHARD", "OFF"], "label": "Tonemapper", "tooltip": "NEUTRAL keeps PZ3D's colours and only rolls off highlights. ACES and AgX are filmic."},
+    {"id": "EXPOSURE", "type": "float", "default": -0.2, "min": -2.0, "max": 2.0, "step": 0.1, "label": "Exposure (EV)"},
+    {"id": "BLOOM", "type": "bool", "default": true, "label": "Bloom", "tooltip": "Glow around highlights brighter than white (sun glints, lamps, wet roads)."},
+    {"id": "BLOOM_STRENGTH", "type": "float", "default": 1.0, "min": 0.0, "max": 1.0, "step": 0.05, "label": "Bloom strength"},
+    {"id": "SATURATION", "type": "float", "default": 1.0, "min": 0.0, "max": 2.0, "step": 0.05, "label": "Saturation"},
+    {"id": "CONTRAST", "type": "float", "default": 1.0, "min": 0.5, "max": 1.5, "step": 0.05, "label": "Contrast"},
+    {"id": "FXAA", "type": "bool", "default": true, "label": "FXAA anti-aliasing"},
+    {"id": "VIGNETTE", "type": "float", "default": 0.2, "min": 0.0, "max": 1.0, "step": 0.05, "label": "Vignette"},
+    {"id": "STATUS_EFFECTS", "type": "bool", "default": true, "label": "Panic and injury effects", "tooltip": "The screen drains of colour when badly hurt and the edges pulse when panicking."},
+    {"id": "SSR", "type": "bool", "default": true, "label": "Reflections (SSR)", "tooltip": "Screen-space reflections on wet ground and puddles when it rains."},
+    {"id": "SSR_STRENGTH", "type": "float", "default": 1.0, "min": 0.0, "max": 2.0, "step": 0.1, "label": "Reflection strength"},
+    {"id": "FLOOR_GLOSS", "type": "float", "default": 0.0, "min": 0.0, "max": 0.6, "step": 0.05, "label": "Dry floor gloss", "tooltip": "Reflections on every floor, also dry and indoors (polished floors, tiles)."},
+    {"id": "VOLUMETRIC", "type": "bool", "default": true, "label": "Volumetric light", "tooltip": "Light shafts through windows, trees and between buildings (PZ3D's sun shadows), haze and lamp glow."},
+    {"id": "VOLUMETRIC_STRENGTH", "type": "float", "default": 1.0, "min": 0.0, "max": 3.0, "step": 0.1, "label": "Volumetric light strength"},
+    {"id": "VOLUMETRIC_DENSITY", "type": "float", "default": 0.004, "min": 0.0, "max": 0.03, "step": 0.001, "label": "Air density", "tooltip": "How thick the air is. Rain and PZ's fog add to it."},
+    {"id": "LAMP_GLOW", "type": "float", "default": 0.6, "min": 0.0, "max": 3.0, "step": 0.1, "label": "Lamp glow", "tooltip": "Glow of street lamps and lights in the air."},
+    {"id": "BEAM_STRENGTH", "type": "float", "default": 1.0, "min": 0.0, "max": 5.0, "step": 0.1, "label": "Flashlight and headlight beams", "tooltip": "How strongly torch, flashlight and car headlight beams show in the air (needs Volumetric light). Rain and fog make them stronger."},
+    {"id": "BODY_FX", "type": "bool", "default": true, "label": "Body effects", "tooltip": "Your character's state on screen: heavy eyelids and slow blinks when tired, sway and a sallow tint when sick, frost when freezing, red pulses in pain, a flash when hurt, and your breath in cold air."},
+    {"id": "BODY_STRENGTH", "type": "float", "default": 1.0, "min": 0.0, "max": 2.0, "step": 0.1, "label": "Body effects strength"}
+  ],
+  "screen": ["TONEMAP", "EXPOSURE", "", "BLOOM", "BLOOM_STRENGTH", "", "SATURATION", "CONTRAST", "VIGNETTE", "", "FXAA", "STATUS_EFFECTS", "", "SSR", "SSR_STRENGTH", "FLOOR_GLOSS", "VOLUMETRIC", "VOLUMETRIC_STRENGTH", "VOLUMETRIC_DENSITY", "LAMP_GLOW", "BEAM_STRENGTH", "", "BODY_FX", "BODY_STRENGTH"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ARF Blizzard",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "A Kentucky winter at its worst: the snow thickens into a white-out that swallows the street, wind drives streaks of snow across the view, colours go cold and pale, bright snow glows, and frost creeps in from the corners (more when your character is freezing). Clear days stay crisp and cold.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 0.7,
+    "puddles": 0.5
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.4,
+    "sun": 0.8,
+    "weather": 1.4,
+    "beams": "BEAM_STRENGTH"
+  }
+}

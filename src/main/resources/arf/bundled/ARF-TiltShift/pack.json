@@ -1,0 +1,17 @@
+{
+  "name": "ARF Tilt-Shift",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Knox County as a model town: a tilt-shift lens keeps a band of the screen sharp and blurs above and below it, so everything looks like a tiny toy diorama. Bright, saturated toy colours and glossy highlights, an optional stop-motion mode, plus reflections and light shafts. Best in the 3D isometric view.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.5,
+    "sun": 0.9,
+    "beams": "BEAM_STRENGTH"
+  }
+}

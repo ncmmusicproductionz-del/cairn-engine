@@ -1,0 +1,7 @@
+{
+  "name": "ARF Toon",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Comic-book Knox County: cel-shaded lighting bands in the world shaders, ink outlines around everything, punchy colours. Uses ARF's default final pass for anti-aliasing.",
+  "arfApi": 1
+}

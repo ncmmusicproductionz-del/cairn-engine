@@ -1,0 +1,17 @@
+{
+  "name": "ARF Autumn",
+  "version": "1.0",
+  "author": "AtomicHD",
+  "description": "Fall in Kentucky: from September to November the trees, bushes and grass turn red, orange and gold (each patch its own colour, steady as you move and turn), the low sun goes golden through the haze, and the light is soft and warm. Tick All year for the colours in any season.",
+  "arfApi": 3,
+  "ssr": {
+    "wet": 1.0
+  },
+  "volumetrics": {
+    "density": "VOLUMETRIC_DENSITY",
+    "lamps": "LAMP_GLOW",
+    "anisotropy": 0.72,
+    "sun": 1.25,
+    "beams": "BEAM_STRENGTH"
+  }
+}
