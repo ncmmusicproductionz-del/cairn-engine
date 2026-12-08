@@ -53,13 +53,31 @@ if (-not (Test-Path $vk)) { Invoke-WebRequest 'https://repo1.maven.org/maven2/or
 # ARF (shader packs) core: its source is not in this repository yet, so it comes from an installed
 # Cairn360 mod (cairn.jar), when there is one: your Zomboid Workshop or mods folder, or Steam's workshop folder.
 $arf = "$root\lib\cairn-arf.jar"
-if (-not (Test-Path $arf)) {
-    $look = @("$env:USERPROFILE\Zomboid\Workshop", "$env:USERPROFILE\Zomboid\mods", (Join-Path (Split-Path (Split-Path $Game)) "workshop\content\108600"))
-    $found = $look | Where-Object { Test-Path $_ } | ForEach-Object { Get-ChildItem $_ -Recurse -Filter cairn.jar -ErrorAction SilentlyContinue } | Select-Object -First 1
-    if ($found) { Copy-Item $found.FullName $arf; Write-Host "== ARF core from $($found.FullName)" -ForegroundColor Cyan }
-}
+$look = @("$env:USERPROFILE\Zomboid\Workshop", "$env:USERPROFILE\Zomboid\mods", (Join-Path (Split-Path (Split-Path $Game)) "workshop\content\108600"))
+$found = $look | Where-Object { Test-Path $_ } | ForEach-Object { Get-ChildItem $_ -Recurse -Filter cairn.jar -ErrorAction SilentlyContinue } | Select-Object -First 1
+if ($found -and -not (Test-Path $arf)) { Copy-Item $found.FullName $arf; Write-Host "== ARF core from $($found.FullName)" -ForegroundColor Cyan }
 if (-not (Test-Path $arf)) { Write-Host '== ARF core not found (no installed Cairn360 cairn.jar). Cairn cannot compile until the ARF source is added.' -ForegroundColor Red; exit 1 }
 $cp = @("$Game\projectzomboid.jar", $vk, $arf)
+
+# 3D models, rugs and far-tree pictures made from the game's own art can't be in this repository.
+# Copy them on this PC only, from an installed Cairn360 mod (the folder cairn.jar came from).
+if ($found) {
+    $media = Join-Path (Split-Path (Split-Path $found.FullName)) "cairn"
+    $dest = "$root\mod\Cairn360\42\media\cairn"
+    foreach ($part in "voxel", "rugs", "lod") {
+        if (Test-Path "$media\$part") {
+            Write-Host "== Copying $part from your Cairn360 mod..." -ForegroundColor Cyan
+            robocopy "$media\$part" "$dest\$part" /E /NJH /NJS /NFL /NDL | Out-Null
+        }
+    }
+    foreach ($pack in Get-ChildItem "$media\texturepacks" -Directory -ErrorAction SilentlyContinue) {
+        foreach ($part in "tiles", "rugs") {
+            if (Test-Path "$($pack.FullName)\$part") {
+                robocopy "$($pack.FullName)\$part" "$dest\texturepacks\$($pack.Name)\$part" /E /NJH /NJS /NFL /NDL | Out-Null
+            }
+        }
+    }
+} else { Write-Host "== No installed Cairn360 mod: furniture shows as plain boxes (no 3D models)." -ForegroundColor Yellow }
 if (Test-Path "$Game\ZombieBuddy.jar") { $cp += "$Game\ZombieBuddy.jar" }
 $files = @(Get-ChildItem "$root\src\main\java", "$root\src\zomboid\java", "$root\src\gltest\java" -Recurse -Filter *.java | ForEach-Object FullName) + "$out\TestArea.java"
 $files | ForEach-Object { '"' + $_.Replace('\', '/') + '"' } | Set-Content "$out\sources.txt" -Encoding ASCII

@@ -9,3 +9,8 @@ saves/
 gamepath.txt
 launcher.properties
 Cairn.bat
+mod/Cairn360/42/media/cairn/voxel/
+mod/Cairn360/42/media/cairn/rugs/
+mod/Cairn360/42/media/cairn/lod/
+mod/Cairn360/42/media/cairn/texturepacks/*/tiles/
+mod/Cairn360/42/media/cairn/texturepacks/*/rugs/

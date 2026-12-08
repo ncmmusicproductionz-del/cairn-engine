@@ -1,0 +1,348 @@
+// AtomicHD (aka ZED) material library, shipped with Cairn. Reference as "atomics:<name>" from your own packs.
+{
+ "cairnPack": 1,
+ "id": "atomics",
+ "name": "AtomicHD material library",
+ "version": "tc88",
+ "priority": -10,
+ "textures": {
+  "bush_autumn": "bush_autumn.png",
+  "bush_azalea": "bush_azalea.png",
+  "bush_burgundy": "bush_burgundy.png",
+  "bush_dark": "bush_dark.png",
+  "bush_fern": "bush_fern.png",
+  "bush_golden": "bush_golden.png",
+  "bush_green": "bush_green.png",
+  "bush_hydrangea": "bush_hydrangea.png",
+  "bush_lilac": "bush_lilac.png",
+  "bush_white": "bush_white.png",
+  "flowers_purple": "flowers_purple.png",
+  "flowers_red": "flowers_red.png",
+  "flowers_yellow": "flowers_yellow.png",
+  "grass_clover": "grass_clover.png",
+  "grass_dry": "grass_dry.png",
+  "grass_lush": "grass_lush.png",
+  "grass_meadow": "grass_meadow.png",
+  "grass_short": "grass_short.png",
+  "grass_sparse": "grass_sparse.png",
+  "grass_tall": "grass_tall.png",
+  "grass_tall_green": "grass_tall_green.png",
+  "hedge_leaves": "hedge_leaves.png",
+  "leaf_brown": "leaf_brown.png",
+  "leaf_orange": "leaf_orange.png",
+  "leaf_red": "leaf_red.png",
+  "leaf_yellow": "leaf_yellow.png",
+  "plant_leaves": "plant_leaves.png",
+  "shrub_autumn": "shrub_autumn.png",
+  "shrub_bluegreen": "shrub_bluegreen.png",
+  "shrub_burgundy": "shrub_burgundy.png",
+  "shrub_dark": "shrub_dark.png",
+  "shrub_flowering_blue": "shrub_flowering_blue.png",
+  "shrub_flowering_lilac": "shrub_flowering_lilac.png",
+  "shrub_flowering_pink": "shrub_flowering_pink.png",
+  "shrub_flowering_red": "shrub_flowering_red.png",
+  "shrub_flowering_white": "shrub_flowering_white.png",
+  "shrub_flowering_yellow": "shrub_flowering_yellow.png",
+  "shrub_golden": "shrub_golden.png",
+  "shrub_green": "shrub_green.png",
+  "shrub_lime": "shrub_lime.png",
+  "wildflowers": "wildflowers.png",
+  "wildflowers_meadow": "wildflowers_meadow.png"
+ },
+ "materials": {
+  "bush_autumn": {
+   "albedo": "bush_autumn",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_azalea": {
+   "albedo": "bush_azalea",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_burgundy": {
+   "albedo": "bush_burgundy",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_dark": {
+   "albedo": "bush_dark",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_fern": {
+   "albedo": "bush_fern",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_golden": {
+   "albedo": "bush_golden",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_green": {
+   "albedo": "bush_green",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_hydrangea": {
+   "albedo": "bush_hydrangea",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_lilac": {
+   "albedo": "bush_lilac",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "bush_white": {
+   "albedo": "bush_white",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "flowers_purple": {
+   "albedo": "flowers_purple",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "flowers_red": {
+   "albedo": "flowers_red",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "flowers_yellow": {
+   "albedo": "flowers_yellow",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_clover": {
+   "albedo": "grass_clover",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_dry": {
+   "albedo": "grass_dry",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_lush": {
+   "albedo": "grass_lush",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_meadow": {
+   "albedo": "grass_meadow",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_short": {
+   "albedo": "grass_short",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_sparse": {
+   "albedo": "grass_sparse",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_tall": {
+   "albedo": "grass_tall",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "grass_tall_green": {
+   "albedo": "grass_tall_green",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "hedge_leaves": {
+   "albedo": "hedge_leaves",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "leaf_brown": {
+   "albedo": "leaf_brown",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "leaf_orange": {
+   "albedo": "leaf_orange",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "leaf_red": {
+   "albedo": "leaf_red",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "leaf_yellow": {
+   "albedo": "leaf_yellow",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "plant_leaves": {
+   "albedo": "plant_leaves",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_autumn": {
+   "albedo": "shrub_autumn",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_bluegreen": {
+   "albedo": "shrub_bluegreen",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_burgundy": {
+   "albedo": "shrub_burgundy",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_dark": {
+   "albedo": "shrub_dark",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_flowering_blue": {
+   "albedo": "shrub_flowering_blue",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_flowering_lilac": {
+   "albedo": "shrub_flowering_lilac",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_flowering_pink": {
+   "albedo": "shrub_flowering_pink",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_flowering_red": {
+   "albedo": "shrub_flowering_red",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_flowering_white": {
+   "albedo": "shrub_flowering_white",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_flowering_yellow": {
+   "albedo": "shrub_flowering_yellow",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_golden": {
+   "albedo": "shrub_golden",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_green": {
+   "albedo": "shrub_green",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "shrub_lime": {
+   "albedo": "shrub_lime",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "wildflowers": {
+   "albedo": "wildflowers",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  },
+  "wildflowers_meadow": {
+   "albedo": "wildflowers_meadow",
+   "roughness": 0.85,
+   "alpha": "mask",
+   "alphaCutoff": 0.5,
+   "doubleSided": true
+  }
+ }
+}
