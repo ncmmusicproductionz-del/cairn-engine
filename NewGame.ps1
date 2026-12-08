@@ -1,3 +1,4 @@
+# Cairn360 by AtomicHD - https://www.youtube.com/atomichd (Cairn360 License, see LICENSE)
 # Makes a new game on the Cairn engine from the starter template.
 # Usage:  powershell -ExecutionPolicy Bypass -File NewGame.ps1 MyGame
 # Then:   powershell -ExecutionPolicy Bypass -File games\MyGame\Run.ps1

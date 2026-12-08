@@ -102,4 +102,13 @@ src/test/java        unit tests
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Cairn is under the **Cairn360 License (attribution required)**; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+In short: you may use, change and share Cairn, and make your own games with it, as long as you:
+
+1. Credit it visibly, on the game and on every page it's published on:
+   `Based on Cairn360 by AtomicHD - https://www.youtube.com/atomichd`
+2. Keep LICENSE, NOTICE and the author line at the top of each source file.
+3. Say that your version is modified, and don't present it as made or endorsed by AtomicHD.
+4. Don't sell it or put it behind a paywall.
+
+Project Zomboid is a game by The Indie Stone and is not covered by this license.

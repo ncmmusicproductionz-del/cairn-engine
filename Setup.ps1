@@ -1,3 +1,4 @@
+# Cairn360 by AtomicHD - https://www.youtube.com/atomichd (Cairn360 License, see LICENSE)
 # Cairn first-run setup.
 #  1. Finds your Project Zomboid install (or asks you to pick the folder).
 #  2. Downloads a Java JDK into .\jdk if there isn't one.

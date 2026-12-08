@@ -1,3 +1,4 @@
+# Cairn360 by AtomicHD - https://www.youtube.com/atomichd (Cairn360 License, see LICENSE)
 # Builds the Cairn core engine (no Project Zomboid needed).
 # Downloads a JDK into .\jdk and LWJGL + JOML into .\lib\core when they're missing,
 # then compiles src\main\java into out\core. Prints the classpath a game needs.
