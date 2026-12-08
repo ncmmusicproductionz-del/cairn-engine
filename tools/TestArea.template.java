@@ -1,4 +1,4 @@
-﻿package cairn.render;
+package cairn.render;
 
 import cairn.asset.AssetConfig;
 import cairn.asset.AssetRegistry;

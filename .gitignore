@@ -4,3 +4,8 @@ build/
 *.class
 *.jar
 *.log
+jdk/
+saves/
+gamepath.txt
+launcher.properties
+Cairn.bat

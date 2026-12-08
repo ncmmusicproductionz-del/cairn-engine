@@ -24,10 +24,20 @@ Cairn360 is the first game built on Cairn. It plays Project Zomboid (Build 42) i
 game files from **your own** copy. You must own Project Zomboid on Steam. No game files are in
 this repository.
 
-Setup with the Cairn launcher (`launcher/`):
+First-time setup (Windows):
 
-1. Install Project Zomboid from Steam.
-2. Start the Cairn launcher. It looks for Project Zomboid. If it can't find it, click **Browse**
+```powershell
+powershell -ExecutionPolicy Bypass -File Setup.ps1
+```
+
+`Setup.ps1` finds your Project Zomboid (or asks you to pick its folder), downloads a Java JDK into `jdk\`,
+compiles Cairn against your own `projectzomboid.jar`, and writes `Cairn.bat`. Until the ARF source is
+in this repository, setup also needs an installed Cairn360 mod (`cairn.jar`) to take the ARF core from.
+
+Then, with the Cairn launcher (`Cairn.bat`):
+
+1. Install Project Zomboid from Steam (and run `Setup.ps1` once).
+2. Start `Cairn.bat`. It looks for Project Zomboid. If it can't find it, click **Browse**
    and pick the folder with `projectzomboid.jar` in it.
 3. Click **Play**. Cairn builds against your `projectzomboid.jar` and reads the maps, tiles,
    textures and sounds from your install.

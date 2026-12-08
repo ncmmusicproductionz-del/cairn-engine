@@ -77,13 +77,19 @@ final class Paths {
 
     /** The Cairn360 mod folder (models, shaders, texture packs): in the install, else the Zomboid workshop copy. */
     static Path cairnMod(Path home) {
+        Path repo = home.resolve("mod/Cairn360");
+        if (isRepo(home) && Files.isDirectory(repo)) return repo;
         Path in = home.resolve("Cairn360/Contents/mods/Cairn360");
         if (Files.isDirectory(in)) return in;
         return Path.of(System.getProperty("user.home"), "Zomboid/Workshop/Cairn360/Contents/mods/Cairn360");
     }
 
+    /** Is this folder a checkout of the GitHub repository (built by Setup.ps1)? */
+    static boolean isRepo(Path home) { return Files.isDirectory(home.resolve("src/main/java")) && Files.isDirectory(home.resolve("launcher/src")); }
+
     /** Is this folder a Cairn360 install (the engine and its Java are in it)? */
     static boolean isCairn(Path home) {
+        if (isRepo(home)) return Files.isRegularFile(home.resolve("jdk/bin/java.exe")) && Files.isDirectory(home.resolve("out/classes"));
         return Files.isRegularFile(home.resolve("jdk/bin/java.exe")) && Files.isDirectory(home.resolve("editor/shots/classes"));
     }
 
