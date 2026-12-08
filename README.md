@@ -7,16 +7,45 @@ shader packs (ARF), far-terrain LOD, and a GL test rig.
 Cairn started life as Cairn360, which plays Project Zomboid's data in 3D. This repository is the
 engine on its own, so anyone can build their own games and tools on it. No game files are included.
 
+## Make your own game (no Project Zomboid needed)
+
+```powershell
+powershell -ExecutionPolicy Bypass -File NewGame.ps1 MyGame
+```
+```powershell
+powershell -ExecutionPolicy Bypass -File games\MyGame\Run.ps1
+```
+
+`NewGame.ps1` copies the starter template (`templates/starter`) to `games/MyGame`. The first run
+downloads a JDK and LWJGL/JOML, builds the Cairn core (`src/main/java`), then builds and starts your game.
+
+The starter gives you a window, a ground, a player you walk with **WASD** (Shift to run), a third-person
+orbit camera (hold the **right mouse button**), and every `.glb`/`.gltf` in `games/MyGame/assets/models`
+placed in the world. Edit `games/MyGame/src/mygame/MyGameGame.java`:
+
+- `setup()`: build your scene once.
+- `update(dt)`: your game logic, every frame.
+- `draw()`: rendering.
+
+What the core gives you to build on:
+
+| Package | What's in it |
+|---|---|
+| `cairn.asset` | glTF/GLB and OBJ loaders, textures, asset registry, content packs, material swaps, streaming |
+| `cairn.render.gl` | GL backend (meshes, textures), shader programs, render targets, texture compression |
+| `cairn.render` | sky, shadows, deferred lights, weather, water, foliage, temporal AA, far-world LOD, culling |
+| `cairn.render.crowd` | instanced animated crowds (skeletons, `.x` animation files, wardrobes) |
+| `cairn.frame` | geometry builder, static batches, procedural furniture, roofs, tree crowns |
+| `cairn.view` | camera rig: orbit/third-person, follow, mouse look, view modes |
+
 ## Status: work in progress
 
-The engine does not build on its own yet. Known gaps:
+- The core (`src/main/java`) builds on its own with LWJGL and JOML.
+- The full renderer (`CairnRenderer`) and the gameplay systems are still in `src/zomboid/java`,
+  because they're tied to Project Zomboid's data. Moving them into the core is ongoing work.
+- **ARF core (`atomics.arf`) source is missing**; for now the Zomboid build takes it from an installed Cairn360 mod.
 
-- **ARF core (`atomics.arf`) source is missing.** Code that uses it (`ArfLink`, `ArfGuard`, …) will not compile until it is restored.
-- **Some files still reference game-side classes** that were left out, such as `SpriteArt`, `VanillaRoofs`,
-  `SpriteCarve` and `SpriteFit`. These need small interfaces, so a game "pack" can plug in its own content.
-- `Characters` uses `jassimp` (Assimp bindings), which is not yet declared as a dependency.
-
-Contributions that close these gaps are welcome.
+Contributions are welcome.
 
 ## Cairn360: Project Zomboid in 3D
 
@@ -56,7 +85,9 @@ launcher/            Cairn launcher: finds your game, picks mods and memory, sta
 src/zomboid/java     Project Zomboid side (needs your projectzomboid.jar)
 mod/                 Cairn360 Lua mod and example content packs
 tools/               game-loop template (gen_area.py makes TestArea.java), FindGame.ps1
-src/main/java        engine (cairn.*, atomics.dh)
+src/main/java        Cairn core engine (builds without any game)
+templates/starter    starter game template used by NewGame.ps1
+games/               your games (made by NewGame.ps1)
 src/main/resources   ARF shader packs and engine shaders
 src/gltest/java      GL test rig
 src/gltest/resources test maps (big_city, selftest_town)
